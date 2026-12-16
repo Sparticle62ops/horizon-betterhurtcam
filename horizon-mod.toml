@@ -1,0 +1,20 @@
+id = "betterhurtcam"
+name = "BetterHurtCam"
+version = "1.0.0"
+description = """A Rust port of [BetterHurtCam](https://github.com/uku3lig/betterhurtcam)
+(uku3lig, MIT): the hurt cam's intensity and type, the hearts' blink and the
+F6/F7/F8 keys, carried 1:1.
+
+Licence: MIT. Upstream (c) 2022 uku.
+Source: https://github.com/Sparticle62ops/horizon-betterhurtcam
+"""
+authors = ["uku3lig", "sparticle"]
+license = "MIT"
+homepage = "https://github.com/Sparticle62ops/horizon-betterhurtcam"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+[native]
+game = "26.3"
+horizon = "f00125f61f794aaa3d4e950d301f353b35b6ee3d"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
